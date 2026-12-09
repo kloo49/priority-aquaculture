@@ -1,9 +1,8 @@
-# Homework Assignment 3
-# Prioritizing potential aquaculture
+# Prioritizing Suitable Marine Aquaculture Habitats
 
 [Assignment Link](https://eds-223-geospatial.github.io/assignments/HW3.html)
 
-This assignment explores the suitable area for marine aquaculture along the West Coast of the United States, particularly for oysters (assigned choice) and squids (personal choice).
+Wild fishery harvests are unable to keep up with the growing demand for seafood due to their limited ability to expand. However, Gentry et al. claims that less than 0.015% of global ocean area is needed to solve this issue, so long as the zone conditions are suitable. We are interested in exploring the suitable area for marine aquaculture along the West Coast of the United States, particularly for oysters (assigned choice) and squids (personal choice).
 
 The data are from the following:
 - Aquaculture suitable growing conditions: [SeaLifeBase]()
@@ -11,24 +10,22 @@ The data are from the following:
 - Bathymetry: [General Bathymetric Chart of the Oceans]()
 - Exclusive Economic Zones: [Marineregions.org]()
 
-The deliverables include a map of suitable habitat areas and the area broken down by region (Washington, Oregon, Northern California, Central California, and Southern California) for oysters and squids.
-
 ## Repo Structure:
 ```{r}
 .
-├── aquaculture_analysis.pdf               # Assignment pdf
-├── aquaculture_analysis.qmd               # Assignment quarto doc
+├── aquaculture_analysis.pdf               # Mapping suitable aquaculture (pdf)
+├── aquaculture_analysis.qmd               # Mapping suitable aquaculture (Quarto)
 ├── data
-│   ├── average_annual_sst_2008.tif
-│   ├── average_annual_sst_2009.tif
-│   ├── average_annual_sst_2010.tif
-│   ├── average_annual_sst_2011.tif
-│   ├── average_annual_sst_2012.tif
-│   ├── depth.tif
-│   ├── wc_regions_clean.dbf
-│   ├── wc_regions_clean.prj
-│   ├── wc_regions_clean.shp
-│   └── wc_regions_clean.shx
+│   ├── average_annual_sst_2008.tif        # Average annual SST for 2008
+│   ├── average_annual_sst_2009.tif        # Average annual SST for 2009
+│   ├── average_annual_sst_2010.tif        # Average annual SST for 2010
+│   ├── average_annual_sst_2011.tif        # Average annual SST for 2011
+│   ├── average_annual_sst_2012.tif        # Average annual SST for 2012
+│   ├── depth.tif                          # Bathymetry data
+│   ├── wc_regions_clean.dbf               # EEZ zones (dbf)
+│   ├── wc_regions_clean.prj               # EEZ zones (prj)
+│   ├── wc_regions_clean.shp               # EEZ zones (shapefile)
+│   └── wc_regions_clean.shx               # EEZ zones (shx)
 └── README.md
 ```
 
