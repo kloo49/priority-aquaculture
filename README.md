@@ -1,7 +1,5 @@
 # Prioritizing Suitable Marine Aquaculture Habitats
 
-[Assignment Link](https://eds-223-geospatial.github.io/assignments/HW3.html)
-
 Wild fishery harvests are unable to keep up with the growing demand for seafood due to their limited ability to expand. However, Gentry et al. claims that less than 0.015% of global ocean area is needed to solve this issue, so long as the zone conditions are suitable. We are interested in exploring the suitable area for marine aquaculture along the West Coast of the United States, particularly for oysters (assigned choice) and squids (personal choice).
 
 The repository houses a Quarto document `aquaculture_analysis.qmd` that analyzes suitable Exclusive Economic Zones for aquaculture along the US West Coast. It has been renedered as a pdf `aquaculture_analysis.pdf` so the analysis is visually easier to read with the outputs.
@@ -32,4 +30,5 @@ The data are from the following:
 ## Contributors
 Author: Kelly Loo\
 Instructor: Annie Adams\
-Teaching Assistant: Mary Salami
+Teaching Assistant: Mary Salami\
+Course: EDS 223 - Geospatial Analysis & Remote Sensing
